@@ -1,0 +1,60 @@
+Project Blueprint: DarziLink (v1.0)
+Project Lead: SEPHALI Date: August 8, 2025 Status: Project Kickoff
+
+1. The Problem
+Finding reliable, local, and skilled tailors or ironing services is often a challenge. The market is fragmented, relying on word-of-mouth, which makes it difficult for customers to find quality service and for good providers to reach a wider audience.
+
+2. The Solution: DarziLink
+DarziLink is a mobile application designed to bridge this gap. It provides a simple, trustworthy platform to connect customers with local service professionals.
+Mission Statement: The DarziLink MVP will enable users in Visakhapatnam to easily find, view, and contact local tailors and ironing services.
+
+3. Core Features (Minimum Viable Product)
+To ensure a focused and successful launch, the initial version will include only the most essential features:
+User & Provider Profiles: Simple and secure account creation for both customers and service providers.
+Service Discovery: A map-based interface allowing customers to quickly find nearby services.
+Detailed Provider Listings: Customers can view a provider's business details, list of services, and prices.
+Direct Contact: Users can directly call or get directions to a provider's shop to initiate service.
+Note: Features like in-app payments, booking, and AI-powered style suggestions are planned for future versions but are out of scope for the initial build to ensure a high-quality, stable launch.
+
+4. The Technical Blueprint
+This project will be built using a modern, robust, and scalable technology stack.
+Technology Stack
+Frontend (Mobile App): React Native
+Backend (API Server): Node.js with Express.js
+Database: MongoDB
+Future AI Services: Python
+Database Schema
+The application's data is organized into three logical collections:
+users Collection (Handles all user accounts)
+JSON
+{
+  "fullName": "String",
+  "email": "String",
+  "role": "['customer', 'provider']"
+}
+
+providers Collection (Stores business-specific details)
+JSON
+{
+  "ownerId": "UserID",
+  "businessName": "String",
+  "address": "String",
+  "services": "[{ 'name': 'String', 'price': 'Number' }]"
+}
+
+jobs Collection (Tracks each individual service request)
+JSON
+{
+  "customerId": "UserID",
+  "providerId": "ProviderID",
+  "serviceName": "String",
+  "status": "['requested', 'completed']",
+  "description": "String"
+}
+
+
+
+
+5. Next Steps
+With the planning phase complete, the project now moves into Sprint 1: Backend Development. The immediate next steps involve setting up the server, database, and project repository.
+
